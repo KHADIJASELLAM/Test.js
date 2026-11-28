@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Profile Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="brand">PROFILE<span>STUDIO</span></div>
+    <div class="nav-right">
+        <span class="online-dot"></span>
+        Personal Portfolio
+        <button id="themeBtn">☾ Dark Mode</button>
+    </div>
+</header>
+
+<main class="layout">
+
+    <section class="intro">
+        <span class="eyebrow">PERSONAL BRANDING / 2026</span>
+        <h1 id="mainTitle">Create your own identity.</h1>
+        <p>Personnalisez votre profil et créez une présentation
+           qui reflète votre personnalité.</p>
+        <button id="titleBtn">Découvrir mon profil ↗</button>
+    </section>
+
+    <div class="workspace">
+
+        <!-- PROFILE CARD -->
+        <section class="profile-card">
+
+            <div class="cover">
+                <span class="cover-label">MY PERSONAL SPACE</span>
+                <span class="cover-number">01 / PROFILE</span>
+            </div>
+
+            <div class="profile-body">
+
+                <img id="profileImage"
+                     src="https://i.pravatar.cc/300?img=47"
+                     alt="Photo de profil">
+
+                <div class="identity">
+                    <span class="available">
+                        <span class="online-dot"></span>
+                        AVAILABLE FOR PROJECTS
+                    </span>
+
+                    <h2 id="profileName">Hayat El Amrani</h2>
+
+                    <p id="profileJob">Étudiante en Science des données</p>
+
+                    <p id="profileDescription">
+                        Passionnée par la technologie,
+                        le développement web et la créativité.
+                    </p>
+                </div>
+
+                <div class="skills">
+                    <h3>MY EXPERTISE</h3>
+                    <div class="skill-list">
+                        <span class="skill">HTML</span>
+                        <span class="skill">CSS</span>
+                        <span class="skill">JavaScript</span>
+                        <span class="skill">Python</span>
+                        <span class="skill">Data Science</span>
+                    </div>
+                </div>
+
+                <div class="profile-footer">
+                    <span>EL JADIDA · MOROCCO</span>
+                    <span>© 2026 PROFILE STUDIO</span>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CUSTOMIZATION PANEL -->
+        <section class="editor">
+
+            <div class="editor-heading">
+                <span class="eyebrow">CUSTOMIZATION PANEL</span>
+                <h2>Edit your profile</h2>
+                <p>Modifiez vos informations en temps réel.</p>
+            </div>
+
+            <form id="profileForm">
+
+                <label for="nameInput">Nom complet</label>
+                <input type="text" id="nameInput"
+                       placeholder="Votre nom">
+
+                <label for="jobInput">Spécialité</label>
+                <input type="text" id="jobInput"
+                       placeholder="Votre spécialité">
+
+                <label for="descriptionInput">Description</label>
+                <textarea id="descriptionInput"
+                          placeholder="Parlez de vous..."></textarea>
+
+                <label for="photoInput">Photo de profil</label>
+                <select id="photoInput">
+                    <option value="https://i.pravatar.cc/300?img=47">
+                        Photo 1
+                    </option>
+                    <option value="https://i.pravatar.cc/300?img=44">
+                        Photo 2
+                    </option>
+                    <option value="https://i.pravatar.cc/300?img=48">
+                        Photo 3
+                    </option>
+                </select>
+
+                <label for="colorInput">Couleur du profil</label>
+                <select id="colorInput">
+                    <option value="#7357e8">Violet</option>
+                    <option value="#167d9a">Bleu</option>
+                    <option value="#d36b48">Orange</option>
+                    <option value="#268b68">Vert</option>
+                </select>
+
+                <button type="submit" class="save-btn">
+                    Enregistrer les modifications ↗
+                </button>
+
+            </form>
+
+            <div id="message"></div>
+
+        </section>
+
+    </div>
+
+    <!-- INTERACTION -->
+    <section class="interaction">
+
+        <div>
+            <span class="eyebrow">INTERACTION</span>
+            <h2>Explore the experience</h2>
+            <p>Testez les interactions JavaScript.</p>
+        </div>
+
+        <div class="counter-box">
+            <span>NOMBRE DE CLICS</span>
+            <h2 id="counter">00</h2>
+            <button id="counterBtn">Tester le compteur +</button>
+        </div>
+
+    </section>
+
+    <footer>
+        CREATIVE PROFILE STUDIO — JAVASCRIPT DOM & EVENTS
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
