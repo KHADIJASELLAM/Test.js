@@ -1,0 +1,399 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f5f4fa;
+    color: #202035;
+    transition: 0.3s;
+}
+
+.navbar {
+    height: 75px;
+    padding: 0 7%;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #eeeaf5;
+}
+
+.brand {
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-size: 19px;
+}
+
+.brand span {
+    color: #7357e8;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+    color: #77758a;
+}
+
+.navbar button {
+    background: #f1effa;
+    color: #7357e8;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.online-dot {
+    width: 8px;
+    height: 8px;
+    background: #35bd85;
+    display: inline-block;
+    border-radius: 50%;
+}
+
+.layout {
+    max-width: 1150px;
+    margin: auto;
+    padding: 65px 25px;
+}
+
+.intro {
+    margin-bottom: 40px;
+}
+
+.eyebrow {
+    color: #7357e8;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.intro h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    margin: 15px 0;
+    letter-spacing: -2px;
+}
+
+.intro p,
+.editor-heading p,
+.interaction p {
+    color: #9290a4;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.intro button {
+    margin-top: 20px;
+    background: #7357e8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 13px 20px;
+    cursor: pointer;
+}
+
+.workspace {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 25px;
+    align-items: start;
+}
+
+/* PROFILE */
+
+.profile-card,
+.editor,
+.counter-box {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 12px 35px #2520440a;
+}
+
+.cover {
+    height: 160px;
+    background: linear-gradient(120deg, #30245f, #9479ed);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 25px;
+    color: white;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.profile-body {
+    padding: 0 30px 25px;
+}
+
+.profile-body img {
+    width: 115px;
+    height: 115px;
+    border-radius: 18px;
+    border: 5px solid white;
+    object-fit: cover;
+    margin-top: -55px;
+    position: relative;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.identity {
+    margin-top: 15px;
+}
+
+.available {
+    font-size: 9px;
+    color: #35a77b;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.identity h2 {
+    font-size: 25px;
+    margin: 12px 0 7px;
+}
+
+.identity p {
+    color: #9290a4;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+#profileDescription {
+    margin-top: 17px;
+    max-width: 400px;
+}
+
+.skills {
+    margin-top: 30px;
+}
+
+.skills h3 {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+.skill-list {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.skill {
+    background: #f1effa;
+    color: #7357e8;
+    padding: 9px 12px;
+    font-size: 10px;
+    border-radius: 6px;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.skill:hover {
+    background: #7357e8;
+    color: white;
+}
+
+.profile-footer {
+    border-top: 1px solid #eeeef4;
+    margin-top: 30px;
+    padding-top: 18px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 9px;
+    color: #aaa7b7;
+}
+
+/* EDITOR */
+
+.editor {
+    padding: 28px;
+}
+
+.editor-heading h2 {
+    margin: 12px 0 7px;
+    font-size: 23px;
+}
+
+form {
+    margin-top: 25px;
+}
+
+form label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    margin: 16px 0 8px;
+}
+
+form input,
+form textarea,
+form select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #e8e6f0;
+    background: #faf9fc;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+}
+
+form textarea {
+    height: 85px;
+    resize: vertical;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+    border-color: #7357e8;
+}
+
+.save-btn {
+    width: 100%;
+    padding: 14px;
+    background: #7357e8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-top: 22px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#message {
+    font-size: 12px;
+    margin-top: 15px;
+    color: #269b70;
+}
+
+/* INTERACTION */
+
+.interaction {
+    margin-top: 30px;
+    padding: 25px;
+    background: #ebe7fb;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.interaction h2 {
+    margin: 10px 0;
+    font-size: 21px;
+}
+
+.counter-box {
+    padding: 20px;
+    text-align: center;
+    min-width: 210px;
+}
+
+.counter-box span {
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: #9290a4;
+}
+
+.counter-box h2 {
+    font-size: 35px;
+    color: #7357e8;
+    margin: 10px;
+}
+
+.counter-box button {
+    background: #7357e8;
+    color: white;
+    border: none;
+    padding: 11px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #aaa7b7;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+/* DARK MODE */
+
+body.dark {
+    background: #151527;
+    color: white;
+}
+
+body.dark .navbar,
+body.dark .profile-card,
+body.dark .editor,
+body.dark .counter-box {
+    background: #24243c;
+    color: white;
+}
+
+body.dark .interaction {
+    background: #292543;
+}
+
+body.dark .skill {
+    background: #393252;
+    color: #c7baff;
+}
+
+body.dark .profile-footer {
+    border-color: #41415a;
+}
+
+body.dark form input,
+body.dark form textarea,
+body.dark form select {
+    background: #33334c;
+    color: white;
+    border-color: #494962;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+    .workspace {
+        grid-template-columns: 1fr;
+    }
+
+    .layout {
+        padding: 35px 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        padding: 0 15px;
+    }
+
+    .nav-right {
+        font-size: 0;
+    }
+
+    .profile-body {
+        padding: 0 20px 20px;
+    }
+
+    .profile-footer {
+        gap: 10px;
+        font-size: 8px;
+    }
+}
